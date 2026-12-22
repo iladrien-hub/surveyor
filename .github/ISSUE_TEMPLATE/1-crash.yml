@@ -1,0 +1,30 @@
+name: Crash
+description: The game or server crashes.
+title: "[Crash] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What were you doing?
+      description: Describe what you did right before the crash.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Crash report
+      description: >
+        Find the newest file in the "crash-reports" folder of your Minecraft folder. If there is none, use "latest.log" from the "logs" folder.
+        Upload the file to https://mclo.gs/ and put the link here. Don't paste the file's contents.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versions
+      description: The versions of Surveyor, Create, Copycats+, and NeoForge. The **Mods** screen lists them.
+      placeholder: Surveyor 0.1.0-beta.1, Create 6.0.10, Copycats+ 3.0.11, NeoForge 21.1.267
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Other mods
+      description: List your other mods, or name the modpack and its version. If you can, test with only Create, Copycats+, and Surveyor.

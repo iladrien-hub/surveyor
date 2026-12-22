@@ -1,0 +1,36 @@
+name: Other bug
+description: Anything else that does not work as it should.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Describe what happened and what you expected instead. Add screenshots or a video if they help.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that make it happen again.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versions
+      description: The versions of Surveyor, Create, Copycats+, and NeoForge. The **Mods** screen lists them.
+      placeholder: Surveyor 0.1.0-beta.1, Create 6.0.10, Copycats+ 3.0.11, NeoForge 21.1.267
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Other mods
+      description: List your other mods, or name the modpack and its version. If you can, test with only Create, Copycats+, and Surveyor.
+  - type: input
+    attributes:
+      label: Game log
+      description: >
+        Find "latest.log" in the "logs" folder of your Minecraft folder.
+        Upload the file to https://mclo.gs/ and put the link here. Don't paste the file's contents.
+    validations:
+      required: false

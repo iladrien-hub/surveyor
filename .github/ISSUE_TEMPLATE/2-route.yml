@@ -1,0 +1,54 @@
+name: Bad route
+description: Surveyor refuses a route it should find, or plans one that looks wrong.
+title: "[Route] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What's wrong with the route?
+      description: Describe what you got and what you expected. If the table shows an error, copy its text. Add screenshots if you can.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Start and end
+      description: For both points, give x, y, z, and the direction of travel.
+      placeholder: "100 64 200 east, to 3100 70 450 north"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: World seed
+      description: To see it, run /seed. With the seed and the points, the route can be planned again. Leave it out if the world is private.
+      placeholder: "8675309"
+    validations:
+      required: false
+  - type: dropdown
+    attributes:
+      label: Track
+      options:
+        - Single track
+        - Double track
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Terrain mods
+      description: List mods and datapacks that change terrain, such as Terralith or Tectonic. If you have none, write "none".
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versions
+      description: The versions of Surveyor, Create, Copycats+, and NeoForge. The **Mods** screen lists them.
+      placeholder: Surveyor 0.1.0-beta.1, Create 6.0.10, Copycats+ 3.0.11, NeoForge 21.1.267
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Game log
+      description: >
+        Find "latest.log" in the "logs" folder of your Minecraft folder.
+        Upload the file to https://mclo.gs/ and put the link here. Don't paste the file's contents.
+    validations:
+      required: false
